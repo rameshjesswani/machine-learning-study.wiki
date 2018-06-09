@@ -4,3 +4,7 @@
 ```
 [0,0,1,0,0,0,0,0,0,0]
 ```
+## Loss or cost function
+* It represents how far off our model is from our desired outcome. We try to minimize that error, and the smaller the error margin, the better our model is.
+### Different Loss function
+* **cross-entropy**
