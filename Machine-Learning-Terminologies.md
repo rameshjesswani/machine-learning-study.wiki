@@ -8,3 +8,7 @@
 * It represents how far off our model is from our desired outcome. We try to minimize that error, and the smaller the error margin, the better our model is.
 ### Different Loss function
 * **cross-entropy**
+
+## Early stopping
+* It is a form of regularization used to avoid over-fitting when training a model with an iterative method such as gradient descent. Furthermore, early stopping rules provide guidance as to how many iterations can be run before the models begins to over-fit. 
+* Early stopping rules provide guidance as to how many iterations can be run before the learner begins to over-fit. Early stopping rules have been employed in many different machine learning methods, with varying amounts of theoretical foundation.
