@@ -12,3 +12,10 @@
 ## Early stopping
 * It is a form of regularization used to avoid over-fitting when training a model with an iterative method such as gradient descent. Furthermore, early stopping rules provide guidance as to how many iterations can be run before the models begins to over-fit. 
 * Early stopping rules provide guidance as to how many iterations can be run before the learner begins to over-fit. Early stopping rules have been employed in many different machine learning methods, with varying amounts of theoretical foundation.
+
+## Distant supervision
+A Distant supervision algorithm usually has the following steps: 
+* It may have some labeled training data 
+* It "has" access to a pool of unlabeled data 
+* It has an operator that allows it to sample from this unlabeled data and label them and this operator is expected to be noisy in its labels 
+* The algorithm then collectively utilizes the original labeled training data if it had and this new noisily labeled data to give the final output.
