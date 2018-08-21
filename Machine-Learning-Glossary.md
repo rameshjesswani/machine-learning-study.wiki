@@ -31,7 +31,10 @@ A Distant supervision algorithm usually has the following steps:
 * The bigger the gap between two datasets, the less effective pre-training will be. It makes little sense to pre-train a network for image classification by training it one financial data first. In this case there's too much disconnect between the pre-training and fine-tuning stages.
 
 
-
+## Confusion Matrix
+* Technique that summarizes the performance of the classification algorithm 
+* **Confusion Matrix shows the ways in which our classification model is confused when it makes predictions**
+* The number of correct and incorrect predictions for each class are summarized in one matrix
 
 
 
