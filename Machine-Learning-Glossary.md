@@ -36,5 +36,8 @@ A Distant supervision algorithm usually has the following steps:
 * **Confusion Matrix shows the ways in which our classification model is confused when it makes predictions**
 * The number of correct and incorrect predictions for each class are summarized in one matrix
 
+## Deep Learning Training Loop
 
+![General Training Loop in Deep Learning](https://github.com/rameshjesswani/machine-learning-study/blob/master/images/trainingLoopDL.png)
 
+Source: Deep Learning with Python book 
