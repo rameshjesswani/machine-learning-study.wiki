@@ -30,6 +30,12 @@ A Distant supervision algorithm usually has the following steps:
 * Using a pre-trained network makes sense if both the datasets of two tasks are related, so that pre-trained network can be more effective. 
 * The bigger the gap between two datasets, the less effective pre-training will be. It makes little sense to pre-train a network for image classification by training it one financial data first. In this case there's too much disconnect between the pre-training and fine-tuning stages.
 
+## End-to-End Learning
+* End-to-end learning usually **refers to omitting any hand-crafted intermediary algorithms and directly learning the solution of a given problem from the sampled dataset.** This could involve concatenation of different networks such as multiple CNNs and LSTMs, which are trained simultaneously.
+* For the OCR example, instead of trying to classify characters and clustering them into words, it is shown to be a better approach to directly use CNNs to regress the words themselves.
+* In self driving cars, the network can be trained to directly learn how to drive.
+* In all such examples, the **idea is to let the network go from the "raw-est" possible data to the final-most output**. This is found to perform better. **End-to-end learning reduces the effort of human design and performs better in most applications.**
+
 
 ## Confusion Matrix
 * Technique that summarizes the performance of the classification algorithm 
